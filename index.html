@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RSS Aggregator</title>
+  </head>
+  <body>
+    <div id="app" class="container py-5">
+      <h1 class="mb-4">RSS Aggregator</h1>
+      <form id="rss-form" class="row g-3">
+        <div class="col-12 col-md-9">
+          <label for="rss-url" class="form-label">RSS URL</label>
+          <input
+            type="url"
+            id="rss-url"
+            class="form-control"
+            placeholder="https://example.com/feed.xml"
+            required
+          />
+        </div>
+        <div class="col-12 col-md-3 d-flex align-items-end">
+          <button type="submit" class="btn btn-primary w-100">Добавить</button>
+        </div>
+      </form>
+      <div id="feedback" class="form-text mt-2"></div>
+      <hr class="my-4" />
+      <div id="feeds"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
